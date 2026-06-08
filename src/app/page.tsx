@@ -65,9 +65,9 @@ export default function LandingPage() {
         {
           imageSrc: "http://img.b2bpic.net/free-photo/side-view-smiley-man-outdoors-with-copy-space_23-2148612961.jpg",          imageAlt: "Happy client in barbershop"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-armchairs-barber-shop_140725-7720.jpg",          imageAlt: "Clean and modern barbershop interior"},
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-armchairs-barber-shop_140725-7720.jpg?_wi=1",          imageAlt: "Clean and modern barbershop interior"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/set-razors-table_23-2147736987.jpg",          imageAlt: "Barber tools on a clean counter"},
+          imageSrc: "http://img.b2bpic.net/free-photo/set-razors-table_23-2147736987.jpg?_wi=1",          imageAlt: "Barber tools on a clean counter"},
       ]}
     />
   </div>
@@ -97,7 +97,7 @@ export default function LandingPage() {
         {
           title: "Expert Fades & Cuts",          description: "Jay's precision and attention to detail ensure every fade and haircut is on point, leaving you looking sharp and stylish.",          imageSrc: "http://img.b2bpic.net/free-photo/funny-worker-amusing-colleague-office-telling-joke_482257-102093.jpg",          imageAlt: "Barber giving a precision fade"},
         {
-          title: "Welcoming & Clean Atmosphere",          description: "Walk into a comfortable and well-maintained space where you can relax, chat, and even catch some sports on TV.",          imageSrc: "http://img.b2bpic.net/free-photo/luxury-armchairs-barber-shop_140725-7720.jpg",          imageAlt: "Clean and modern barbershop interior"},
+          title: "Welcoming & Clean Atmosphere",          description: "Walk into a comfortable and well-maintained space where you can relax, chat, and even catch some sports on TV.",          imageSrc: "http://img.b2bpic.net/free-photo/luxury-armchairs-barber-shop_140725-7720.jpg?_wi=2",          imageAlt: "Clean and modern barbershop interior"},
         {
           title: "Convenient Location",          description: "Easily accessible within the Easton Park food truck area, making it simple to grab a treat before or after your appointment.",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-couple-funfair_23-2148311275.jpg",          imageAlt: "Food trucks in a vibrant park setting"},
       ]}
@@ -192,7 +192,7 @@ export default function LandingPage() {
       tag="Book Your Experience"
       title="Ready for a Fresh Cut?"
       description="Schedule your next appointment with Jay at Easton Park Tiny Barbershop. Easy booking through our online system ensures you get the perfect time slot."
-      imageSrc="http://img.b2bpic.net/free-photo/set-razors-table_23-2147736987.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/set-razors-table_23-2147736987.jpg?_wi=2"
       imageAlt="Barber tools on a clean counter"
       mediaAnimation="opacity"
       mediaPosition="left"
